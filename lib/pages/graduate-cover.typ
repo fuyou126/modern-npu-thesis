@@ -104,7 +104,7 @@
     v(140pt)
     text(zh(2))[
       #table(
-        columns: (2.34cm, 9.13cm),
+        columns: (2.34cm, 10.5cm),
         rows: (1.45cm, 1.45cm),
         ..info-row([题目：], [#info.title.at(0, default: "")]),
         ..info-row([], [#info.title.at(1, default: "")]),

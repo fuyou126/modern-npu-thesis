@@ -1,114 +1,259 @@
-%% 研究生学位论文示例参考文献
+%% 绪论
 
-% 期刊
-@article{周融2003,
-  author  = {周融 and 任志国 and 杨尚雷 and 厉星星},
-  title   = {对新形势下毕业设计管理工作的思考与实践},
-  journal = {电气电子教学学报},
-  year    = {2003},
-  volume  = {283},
-  number  = {6},
-  pages   = {107-109}
+@misc{deepseek2026v4,
+  author        = {{DeepSeek-AI}},
+  title         = {{DeepSeek-V4}: Towards Highly Efficient Million-Token Context Intelligence},
+  year          = {2026},
+  date          = {2026-04-26},
+  eprint        = {2606.19348},
+  archivePrefix = {arXiv},
+  medium        = {OL},
+  url           = {https://arxiv.org/abs/2606.19348},
+  urldate       = {2026-12-24},
+  doi           = {10.48550/arXiv.2606.19348}
 }
 
-@article{DUBAR2013--,
-  author  = {Dubar, K L. and Mitchell, D A.},
-  title   = {Revealing nature's synthetic potential through the study of ribosomal natural product biosynthesis},
-  journal = {ACS chemical biology},
-  date    = {2013},
-  volume  = {8},
-  number  = {1},
-  pages   = {473-487}
+@inproceedings{rajbhandari2020zero,
+  author    = {Samyam Rajbhandari and Jeff Rasley and Olatunji Ruwase and Yuxiong He},
+  title     = {{ZeRO}: Memory Optimizations Toward Training Trillion Parameter Models},
+  booktitle = {{SC20}: International Conference for High Performance Computing, Networking, Storage and Analysis},
+  address   = {Atlanta, GA},
+  publisher = {IEEE},
+  year      = {2020},
+  pages     = {1--16},
+  doi       = {10.1109/SC41405.2020.00024}
 }
 
-% 专著
-@book{图书馆,
-  author    = {刘国钧 and 王连成},
-  title     = {图书馆史研究},
-  address   = {北京},
-  publisher = {高等教育出版社},
-  year      = {1979},
-  pages     = {15-18}
+@inproceedings{narayanan2021megatron,
+  author    = {Deepak Narayanan and Mohammad Shoeybi and Jared Casper and Patrick LeGresley and Mostofa Patwary and Vijay Korthikanti and Dmitri Vainbrand and Prethvi Kashinkunti and Julie Bernauer and Bryan Catanzaro and Amar Phanishayee and Matei Zaharia},
+  title     = {Efficient Large-Scale Language Model Training on {GPU} Clusters Using {Megatron-LM}},
+  booktitle = {Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis},
+  address   = {New York, NY},
+  publisher = {ACM},
+  year      = {2021},
+  pages     = {1--15},
+  doi       = {10.1145/3458817.3476209}
 }
 
-% 报纸
-@misc{李大伦1998,
-  mark    = {N},
-  author  = {李大伦},
-  title   = {经济全球化的重要性},
-  journal = {光明日报},
-  year    = {1998-12-27},
-  number  = {3}
+@inproceedings{jiang2020byteps,
+  author    = {Yimin Jiang and Yibo Zhu and Chang Lan and Bairen Yi and Yong Cui and Chuanxiong Guo},
+  title     = {A Unified Architecture for Accelerating Distributed {DNN} Training in Heterogeneous {GPU/CPU} Clusters},
+  booktitle = {14th USENIX Symposium on Operating Systems Design and Implementation (OSDI 20)},
+  publisher = {USENIX Association},
+  year      = {2020},
+  pages     = {463--479}
 }
 
-% 会议论文集
-@inproceedings{伍蠡甫,
-  author    = {伍蠡甫},
-  title     = {西方文论选},
-  location  = {上海},
-  publisher = {上海译文出版社},
-  year      = {1979},
-  pages     = {12-17}
+@article{lee2022scalability,
+  author  = {Sunwoo Lee and Qiao Kang and Reda Al-Bahrani and Ankit Agrawal and Alok Choudhary and Wei-keng Liao},
+  title   = {Improving scalability of parallel {CNN} training by adaptively adjusting parameter update frequency},
+  journal = {Journal of Parallel and Distributed Computing},
+  year    = {2022},
+  volume  = {159},
+  pages   = {10--23},
+  doi     = {10.1016/j.jpdc.2021.09.005}
 }
 
-@inproceedings{FOURNEY,
-  author    = {M E Fourney},
-  title     = {Advances in holographic photoelasticity},
-  booktitle = {Symposium on Applications of Holography in Mechanics},
-  location  = {New York},
-  publisher = {ASME},
-  year      = {1971},
-  pages     = {17-38}
+@article{li2020ddp,
+  author  = {Shen Li and Yanli Zhao and Rohan Varma and Omkar Salpekar and Pieter Noordhuis and Teng Li and Adam Paszke and Jeff Smith and Brian Vaughan and Pritam Damania and Soumith Chintala},
+  title   = {{PyTorch} Distributed: Experiences on Accelerating Data Parallel Training},
+  journal = {Proceedings of the VLDB Endowment},
+  year    = {2020},
+  volume  = {13},
+  number  = {12},
+  pages   = {3005--3018},
+  doi     = {10.14778/3415478.3415530}
 }
 
-% 学位论文
-@thesis{张筑生,
-  author      = {张筑生},
-  title       = {微分半动力系统的不变集},
-  address     = {北京},
-  institution = {北京大学数学系数学研究所},
-  year        = {1983},
-  pages       = {1-7}
+@article{zhao2023fsdp,
+  author  = {Yanli Zhao and Andrew Gu and Rohan Varma and Liang Luo and Chien-Chin Huang and Min Xu and Less Wright and Hamid Shojanazeri and Myle Ott and Sam Shleifer and Alban Desmaison and Can Balioglu and Pritam Damania and Bernard Nguyen and Geeta Chauhan and Yuchen Hao and Ajit Mathews and Shen Li},
+  title   = {{PyTorch FSDP}: Experiences on Scaling Fully Sharded Data Parallel},
+  journal = {Proceedings of the VLDB Endowment},
+  year    = {2023},
+  volume  = {16},
+  number  = {12},
+  pages   = {3848--3860},
+  doi     = {10.14778/3611540.3611569}
 }
 
-% 研究报告
-@report{冯西桥1998,
-  author      = {冯西桥},
-  title       = {核反应堆管道和压力容器的LBB分析},
-  location    = {北京},
-  institution = {清华大学核能技术设计研究院},
-  year        = {1997},
-  pages       = {9-10}
+@article{han2025vclos,
+  author  = {Xinchi Han and Shizhen Zhao and Yongxi Lv and Peirui Cao and Weihao Jiang and Qinwei Yang and Yunzhuo Liu and Shengkai Lin and Bo Jiang and Ximeng Liu and Yong Cui and Chenghu Zhou and Xinbing Wang},
+  title   = {{vClos}: Network contention aware scheduling for distributed machine learning tasks in multi-tenant {GPU} clusters},
+  journal = {Computer Networks},
+  year    = {2025},
+  volume  = {268},
+  pages   = {111285},
+  doi     = {10.1016/j.comnet.2025.111285}
 }
 
-% 专利
-@patent{姜锡洲,
-  author   = {姜锡洲},
-  title    = {一种温热外敷药制备方案},
-  location = {中国},
-  number   = {881056073},
-  date     = {1989-07-26}
+@inproceedings{zhou2025ascend,
+  author    = {Yuhang Zhou and Zibo Wang and Zhibin Wang and Ruyi Zhang and Chen Tian and Xiaoliang Wang and Wanchun Dou and Guihai Chen and Bingqiang Wang and Yonghong Tian and Yan Zhang and Hui Wang and Fuchun Wei and Boquan Sun and Jingyi Zhang and Bin She and Teng Su and Yifan Yao and Chunsheng Li and Ziyang Zhang and Yaoyuan Wang and Bin Zhou and Guyue Liu},
+  title     = {Accelerating Model Training on {Ascend} Chips: An Industrial System for Profiling, Analysis and Optimization},
+  booktitle = {2025 USENIX Annual Technical Conference (USENIX ATC 25)},
+  address   = {Boston, MA},
+  publisher = {USENIX Association},
+  year      = {2025},
+  pages     = {1387--1408}
 }
 
-% 标准
-@standard{gbt16159-1996,
-  number = {GB/T 16159—1996},
-  title  = {汉语拼音正词法基本规则}
+@inproceedings{gui2025multiverse,
+  author    = {Fei Gui and Kaihui Gao and Li Chen and Dan Li and Vincent Liu and Ran Zhang and Hongbing Yang and Dian Xiong},
+  title     = {Accelerating Design Space Exploration for {LLM} Training Systems with Multi-experiment Parallel Simulation},
+  booktitle = {22nd USENIX Symposium on Networked Systems Design and Implementation (NSDI 25)},
+  address   = {Philadelphia, PA},
+  publisher = {USENIX Association},
+  year      = {2025},
+  pages     = {473--488}
 }
 
-% 条例
-@misc{科学技术期刊管理办法,
-  author = {中华人民共和国科学技术委员会},
-  title  = {科学技术期刊管理办法},
-  year   = {1991-06-05}
+@inproceedings{wang2025simai,
+  author    = {Xizheng Wang and Qingxu Li and Yichi Xu and Gang Lu and Dan Li and Li Chen and Heyang Zhou and Linkang Zheng and Sen Zhang and Yikai Zhu and Yang Liu and Pengcheng Zhang and Kun Qian and Kunling He and Jiaqi Gao and Ennan Zhai and Dennis Cai and Binzhang Fu},
+  title     = {{SimAI}: Unifying Architecture Design and Performance Tuning for {Large-Scale} Large Language Model Training with Scalability and Precision},
+  booktitle = {22nd USENIX Symposium on Networked Systems Design and Implementation (NSDI 25)},
+  address   = {Philadelphia, PA},
+  publisher = {USENIX Association},
+  year      = {2025},
+  pages     = {541--558}
 }
 
-% 电子文献
-@misc{中国大学学报论文文摘,
-  usera        = {DB},
-  medium       = {CD},
-  author       = {万锦},
-  title        = {中国大学学报论文文摘（1983—1993）. 英文版},
-  howpublished = {北京: 中国大百科全书出版社},
-  year         = {1996}
+%% 集合通信算法性能建模
+
+@article{traff2025broadcast,
+  author  = {Jesper Larsson Träff},
+  title   = {Optimal Broadcast Schedules in Logarithmic Time with Applications to Broadcast, Reduction, All-Broadcast and All-Reduction},
+  journal = {ACM Transactions on Parallel Computing},
+  year    = {2025},
+  volume  = {12},
+  number  = {3},
+  pages   = {1--21},
+  doi     = {10.1145/3735139}
+}
+
+@inproceedings{wilkins2023generalized,
+  author    = {Michael Wilkins and Hanming Wang and Peizhi Liu and Bangyen Pham and Yanfei Guo and Rajeev Thakur and Peter Dinda and Nikos Hardavellas},
+  title     = {Generalized Collective Algorithms for the Exascale Era},
+  booktitle = {2023 IEEE International Conference on Cluster Computing ({CLUSTER})},
+  publisher = {IEEE},
+  year      = {2023},
+  pages     = {60--71},
+  doi       = {10.1109/CLUSTER52292.2023.00013}
+}
+
+@inproceedings{nuriyev2021comparison,
+  author    = {Emin Nuriyev and Alexey Lastovetsky},
+  title     = {A New Model-Based Approach to Performance Comparison of {MPI} Collective Algorithms},
+  booktitle = {Parallel Computing Technologies},
+  editor    = {Victor Malyshkin},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {12942},
+  address   = {Cham},
+  publisher = {Springer},
+  year      = {2021},
+  pages     = {11--25},
+  doi       = {10.1007/978-3-030-86359-3_2}
+}
+
+@inproceedings{liu2025parameterized,
+  author    = {Peizhi Liu and Sean Rhee and Michael Wilkins and Peter Dinda},
+  title     = {Parameterized Algorithms and Parameter Selection for Fast {GPU-GPU} Collective Communication},
+  booktitle = {2025 33rd International Symposium on Modeling, Analysis and Simulation of Computer and Telecommunication Systems ({MASCOTS})},
+  publisher = {IEEE},
+  year      = {2025},
+  pages     = {1--9},
+  doi       = {10.1109/MASCOTS67699.2025.11283230}
+}
+
+@inproceedings{hu2025nccl,
+  author    = {Zhiyi Hu and Siyuan Shen and Tommaso Bonato and Sylvain Jeaugey and Cedell Alexander and Eric Spada and James Dinan and Jeff Hammond and Torsten Hoefler},
+  title     = {Demystifying {NCCL}: An In-Depth Analysis of {GPU} Communication Protocols and Algorithms},
+  booktitle = {2025 IEEE Symposium on High-Performance Interconnects ({HOTI})},
+  publisher = {IEEE},
+  year      = {2025},
+  pages     = {48--59},
+  doi       = {10.1109/HOTI66940.2025.00024}
+}
+
+@inproceedings{shen2025atlahs,
+  author    = {Siyuan Shen and Tommaso Bonato and Zhiyi Hu and Pasquale Jordan and Tiancheng Chen and Torsten Hoefler},
+  title     = {{ATLAHS}: An Application-centric Network Simulator Toolchain for {AI}, {HPC}, and Distributed Storage},
+  booktitle = {Proceedings of the International Conference for High Performance Computing, Networking, Storage and Analysis},
+  address   = {New York, NY},
+  publisher = {ACM},
+  year      = {2025},
+  pages     = {349--367},
+  doi       = {10.1145/3712285.3759838}
+}
+
+%% 大规模AI集群网络性能仿真
+
+@inproceedings{qian2024hpn,
+  author    = {Kun Qian and Yongqing Xi and Jiamin Cao and Jiaqi Gao and Yichi Xu and Yu Guan and Binzhang Fu and Xuemei Shi and Fangbo Zhu and Rui Miao and Chao Wang and Peng Wang and Pengcheng Zhang and Xianlong Zeng and Eddie Ruan and Zhiping Yao and Ennan Zhai and Dennis Cai},
+  title     = {Alibaba {HPN}: A Data Center Network for Large Language Model Training},
+  booktitle = {Proceedings of the ACM SIGCOMM 2024 Conference},
+  address   = {New York, NY},
+  publisher = {ACM},
+  year      = {2024},
+  pages     = {691--706},
+  doi       = {10.1145/3651890.3672265}
+}
+
+@inproceedings{won2023astrasim,
+  author    = {William Won and Taekyung Heo and Saeed Rashidi and Srinivas Sridharan and Sudarshan Srinivasan and Tushar Krishna},
+  title     = {{ASTRA-sim2.0}: Modeling Hierarchical Networks and Disaggregated Systems for Large-model Training at Scale},
+  booktitle = {2023 IEEE International Symposium on Performance Analysis of Systems and Software ({ISPASS})},
+  publisher = {IEEE},
+  year      = {2023},
+  pages     = {283--294},
+  doi       = {10.1109/ISPASS57527.2023.00035}
+}
+
+@inproceedings{wang2026arcadia,
+  author    = {Zhaodong Wang and Satyajeet Singh Ahuja and Xu Zhang and Yuhui Zhang and Max Noormohammadpour and Gregory R. Steinbrecher and Thomas Fuller and Xin Liu and Kevin Quirk and Mikel Jimenez Fernandez and Abhinav Triguna and Yan Cai and Steve Politis and Petr Lapukhov and Naader Hasani and Ying Zhang},
+  title     = {Enabling {AI} Network Cross-Layer Design and Operations with {Arcadia}: A Simulation Platform at Scale},
+  booktitle = {23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI 26)},
+  address   = {Renton, WA},
+  publisher = {USENIX Association},
+  year      = {2026},
+  pages     = {1791--1807}
+}
+
+@inproceedings{khan2022roce,
+  author    = {Tarannum Khan and Saeed Rashidi and Srinivas Sridharan and Pallavi Shurpali and Aditya Akella and Tushar Krishna},
+  title     = {Impact of {RoCE} Congestion Control Policies on Distributed Training of {DNNs}},
+  booktitle = {2022 IEEE Symposium on High-Performance Interconnects ({HOTI})},
+  publisher = {IEEE},
+  year      = {2022},
+  pages     = {39--48},
+  doi       = {10.1109/HOTI55740.2022.00021}
+}
+
+@inproceedings{bai2024unison,
+  author    = {Songyuan Bai and Hao Zheng and Chen Tian and Xiaoliang Wang and Chang Liu and Xin Jin and Fu Xiao and Qiao Xiang and Wanchun Dou and Guihai Chen},
+  title     = {{Unison}: A Parallel-Efficient and User-Transparent Network Simulation Kernel},
+  booktitle = {Proceedings of the Nineteenth European Conference on Computer Systems},
+  address   = {New York, NY},
+  publisher = {ACM},
+  year      = {2024},
+  pages     = {115--131},
+  doi       = {10.1145/3627703.3629574}
+}
+
+@inproceedings{long2026wormhole,
+  author    = {Fei Long and Kaihui Gao and Li Chen and Dan Li and Yiwei Zhang and Fei Gui and Yitao Xing and Wenjia Wei and Bingyang Liu},
+  title     = {Supercharging Packet-level Network Simulation of Large Model Training via Memoization and {Fast-Forwarding}},
+  booktitle = {23rd USENIX Symposium on Networked Systems Design and Implementation (NSDI 26)},
+  address   = {Renton, WA},
+  publisher = {USENIX Association},
+  year      = {2026},
+  pages     = {1131--1151}
+}
+
+@inproceedings{hu2025deepserve,
+  author    = {Junhao Hu and Jiang Xu and Zhixia Liu and Yulong He and Yuetao Chen and Hao Xu and Jiang Liu and Jie Meng and Baoquan Zhang and Shining Wan and Gengyuan Dan and Zhiyu Dong and Zhihao Ren and Changhong Liu and Tao Xie and Dayun Lin and Qin Zhang and Yue Yu and Hao Feng and Xusheng Chen and Yizhou Shan},
+  title     = {{DEEPSERVE}: Serverless Large Language Model Serving at Scale},
+  booktitle = {2025 USENIX Annual Technical Conference (USENIX ATC 25)},
+  address   = {Boston, MA},
+  publisher = {USENIX Association},
+  year      = {2025},
+  pages     = {57--72}
 }
