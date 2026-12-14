@@ -36,6 +36,8 @@
   abstract: ("摘要", "Abstract"),
   abstract-en: ("ABSTRACT", "ABSTRACT"),
   outline: ("目录", "Contents"),
+  list-of-figures: ("图目录", "List of Figures"),
+  list-of-tables: ("表目录", "List of Tables"),
   references: ("参考文献", "References"),
   acknowledgement: ("致谢", "Acknowledgements"),
   appendix: ("附录", "Appendix"),

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="552" viewBox="0 0 990 552">
+  <title>单卡输入 3 MiB 时的 AllReduce 完成时间</title>
+  <rect width="100%" height="100%" fill="white" />
+  <g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="20" fill="#213342">
+    <path d="M110,461.0H834" stroke="#D5DEE3" stroke-width="1" />
+    <text x="96" y="468.0" text-anchor="end">0.5</text>
+    <path d="M110,413.0H834" stroke="#D5DEE3" stroke-width="1" />
+    <text x="96" y="420.0" text-anchor="end">1</text>
+    <path d="M110,365.0H834" stroke="#D5DEE3" stroke-width="1" />
+    <text x="96" y="372.0" text-anchor="end">2</text>
+    <path d="M110,317.0H834" stroke="#D5DEE3" stroke-width="1" />
+    <text x="96" y="324.0" text-anchor="end">4</text>
+    <path d="M110,269.0H834" stroke="#D5DEE3" stroke-width="1" />
+    <text x="96" y="276.0" text-anchor="end">8</text>
+    <path d="M110,221.0H834" stroke="#D5DEE3" stroke-width="1" />
+    <text x="96" y="228.0" text-anchor="end">16</text>
+    <path d="M110,173.0H834" stroke="#D5DEE3" stroke-width="1" />
+    <text x="96" y="180.0" text-anchor="end">32</text>
+    <path d="M110,125.0H834" stroke="#D5DEE3" stroke-width="1" />
+    <text x="96" y="132.0" text-anchor="end">64</text>
+    <path d="M110,77.0H834" stroke="#D5DEE3" stroke-width="1" />
+    <text x="96" y="84.0" text-anchor="end">128</text>
+    <path d="M110,77V461H834" fill="none" stroke="#415363" stroke-width="1.6" />
+    <text x="0" y="0" text-anchor="middle" transform="translate(32,269) rotate(-90)">完成时间（ms，对数刻度）</text>
+    <text x="472" y="535" text-anchor="middle">通信域规模（卡）</text>
+    <path d="M134,461v6" stroke="#415363" stroke-width="1.6" />
+    <text x="134" y="491" text-anchor="middle">32</text>
+    <path d="M272,461v6" stroke="#415363" stroke-width="1.6" />
+    <text x="272" y="491" text-anchor="middle">64</text>
+    <path d="M410,461v6" stroke="#415363" stroke-width="1.6" />
+    <text x="410" y="491" text-anchor="middle">128</text>
+    <path d="M548,461v6" stroke="#415363" stroke-width="1.6" />
+    <text x="548" y="491" text-anchor="middle">256</text>
+    <path d="M686,461v6" stroke="#415363" stroke-width="1.6" />
+    <text x="686" y="491" text-anchor="middle">512</text>
+    <path d="M824,461v6" stroke="#415363" stroke-width="1.6" />
+    <text x="824" y="491" text-anchor="middle">1024</text>
+    <path d="M242,32h58" stroke="#315E9E" stroke-width="3" />
+    <path d="M-5,-5h10v10h-10Z" transform="translate(271,32)" fill="white" stroke="#315E9E" stroke-width="2.8" />
+    <text x="312" y="39" text-anchor="start">Ring</text>
+    <polyline points="134,399.86 272,358.4 410,310.1 548,261.94 686,214.18 824,166.63" fill="none" stroke="#315E9E" stroke-width="3.2" />
+    <path d="M-5,-5h10v10h-10Z" transform="translate(134,399.86)" fill="white" stroke="#315E9E" stroke-width="2.8" />
+    <path d="M-5,-5h10v10h-10Z" transform="translate(272,358.4)" fill="white" stroke="#315E9E" stroke-width="2.8" />
+    <path d="M-5,-5h10v10h-10Z" transform="translate(410,310.1)" fill="white" stroke="#315E9E" stroke-width="2.8" />
+    <path d="M-5,-5h10v10h-10Z" transform="translate(548,261.94)" fill="white" stroke="#315E9E" stroke-width="2.8" />
+    <path d="M-5,-5h10v10h-10Z" transform="translate(686,214.18)" fill="white" stroke="#315E9E" stroke-width="2.8" />
+    <path d="M-5,-5h10v10h-10Z" transform="translate(824,166.63)" fill="white" stroke="#315E9E" stroke-width="2.8" />
+    <path d="M425,32h58" stroke="#B34B21" stroke-width="3" stroke-dasharray="10 5" />
+    <path d="M0,-7L6.5,5H-6.5Z" transform="translate(454,32)" fill="white" stroke="#B34B21" stroke-width="2.8" />
+    <text x="495" y="39" text-anchor="start">AHC</text>
+    <polyline points="134,374.1 272,333.82 410,290.08 548,244.6 686,198.1 824,150.86" fill="none" stroke="#B34B21" stroke-width="3.2" stroke-dasharray="10 5" />
+    <path d="M0,-7L6.5,5H-6.5Z" transform="translate(134,374.1)" fill="white" stroke="#B34B21" stroke-width="2.8" />
+    <path d="M0,-7L6.5,5H-6.5Z" transform="translate(272,333.82)" fill="white" stroke="#B34B21" stroke-width="2.8" />
+    <path d="M0,-7L6.5,5H-6.5Z" transform="translate(410,290.08)" fill="white" stroke="#B34B21" stroke-width="2.8" />
+    <path d="M0,-7L6.5,5H-6.5Z" transform="translate(548,244.6)" fill="white" stroke="#B34B21" stroke-width="2.8" />
+    <path d="M0,-7L6.5,5H-6.5Z" transform="translate(686,198.1)" fill="white" stroke="#B34B21" stroke-width="2.8" />
+    <path d="M0,-7L6.5,5H-6.5Z" transform="translate(824,150.86)" fill="white" stroke="#B34B21" stroke-width="2.8" />
+    <path d="M603,32h58" stroke="#006E5B" stroke-width="3" stroke-dasharray="3 4" />
+    <circle cx="632" cy="32" r="6.6" fill="#006E5B" stroke="white" stroke-width="1.4" />
+    <text x="673" y="39" text-anchor="start">分层多树</text>
+    <polyline points="134,421.4 272,399.86 410,395.34 548,381.37 686,377.66 824,369.06" fill="none" stroke="#006E5B" stroke-width="3.2" stroke-dasharray="3 4" />
+    <circle cx="134" cy="421.4" r="6.6" fill="#006E5B" stroke="white" stroke-width="1.4" />
+    <circle cx="272" cy="399.86" r="6.6" fill="#006E5B" stroke="white" stroke-width="1.4" />
+    <circle cx="410" cy="395.34" r="6.6" fill="#006E5B" stroke="white" stroke-width="1.4" />
+    <circle cx="548" cy="381.37" r="6.6" fill="#006E5B" stroke="white" stroke-width="1.4" />
+    <circle cx="686" cy="377.66" r="6.6" fill="#006E5B" stroke="white" stroke-width="1.4" />
+    <circle cx="824" cy="369.06" r="6.6" fill="#006E5B" stroke="white" stroke-width="1.4" />
+    <path d="M834,150.86L853,150.86" stroke="#B34B21" stroke-width="1.5" />
+    <text x="861" y="157.86" text-anchor="start" fill="#B34B21" font-weight="bold">44.054</text>
+    <path d="M834,166.63L853,179.86" stroke="#315E9E" stroke-width="1.5" />
+    <text x="861" y="186.86" text-anchor="start" fill="#315E9E" font-weight="bold">35.083</text>
+    <path d="M834,369.06L853,369.06" stroke="#006E5B" stroke-width="1.5" />
+    <text x="861" y="376.06" text-anchor="start" fill="#006E5B" font-weight="bold">1.886</text>
+  </g>
+</svg>

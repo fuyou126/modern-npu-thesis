@@ -1,0 +1,50 @@
+5.3.3(4) 910B, one blocking FP32 AllReduce per invocation
+2026-12-28T20:56:43+08:00
+PRETTY_NAME="Ubuntu 22.04.3 LTS"
+6.18.58.1-microsoft-standard-WSL2
+model name	: 13th Gen Intel(R) Core(TM) i9-13900HX
+Python 3.10.12
+g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0
+AI_ComSim WSL working copy
+c198fcb272533ba1840e746056837543ffac1cb4
+ .../astra-sim/network_frontend/ns3/common.h        | 10 +++++++++
+ .../system/collective/HcclFlowScheduler.cc         |  8 ++++----
+ .../astra-sim/system/collective/HccsSim.hh         | 24 ++++++++++++++++++++++
+ 3 files changed, 38 insertions(+), 4 deletions(-)
+ns-3 release, --enable-mtp, -t 1, AS_SEND_LAT=3
+SHA-256 of simulator and selected sources
+134650721c7934ca9efa004dd10ed272fd402964b1a8a61c3187b9b828f0976b  ns-3-alibabacloud/simulation/build/scratch/ns3.36.1-AstraSimNetwork
+8dc17d21b432ced8f277e75dcaccba7d2befe65000ac0738699ea4c43bcaf198  ns-3-alibabacloud/simulation/build/lib/libns3.36.1-applications.so
+16526ba2449dbac696fa65393b5c4a1fc5a24fff70e527201c6af47b75970825  ns-3-alibabacloud/simulation/build/lib/libns3.36.1-point-to-point.so
+62b567e36ebadac119fd5764c6609a5bee94020b1c44ea41582a9929d63b7713  ns-3-alibabacloud/simulation/src/point-to-point/model/rdma-hw.cc
+3ffb75ea48640d973f5a613d00fa3988418d27c0f96231cbd8b303ca38805178  ns-3-alibabacloud/simulation/src/point-to-point/model/switch-node.h
+738e421e5caf671e7007d7f6b02a485955e2c351b8cce40f9de099dd8d75c3a1  ns-3-alibabacloud/simulation/src/point-to-point/model/switch-mmu.cc
+a6d281d11439bdcbef970b2cb6f1b8a68c611e033d8473fb8c76425d4882b2a7  astra-sim-alibabacloud/astra-sim/network_frontend/ns3/entry.h
+e9b871593014278f2eb0ed5bc2da6b50d11fb3b7d252a6717c83c5cdd8cdb852  astra-sim-alibabacloud/astra-sim/network_frontend/ns3/common.h
+6b1454cff46b16d8549ea1d723a9e96ad08dd56e4a1c8918663f28bfbbf5b227  astra-sim-alibabacloud/astra-sim/system/MockHcclFlowModel.cc
+fb39f47c686a166d7464053da46416a882129b5c3a5e629a0748795751fa477b  astra-sim-alibabacloud/astra-sim/system/collective/HcclFlowScheduler.cc
+13d288274fea14d66f0a264493612b627c25fc7526a4b1fda5819ba7c54f710a  astra-sim-alibabacloud/astra-sim/system/collective/HcclFlowScheduler.hh
+3c5f635f3b91acf58322e70953232a2c04de8f0c571a066a2cbfd68e1eef94d3  astra-sim-alibabacloud/astra-sim/system/collective/HccsSim.hh
+SHA-256 of the HCCL input models and scripts
+56728c3fa4811032467dc514e165930382fe9a50fbf3f5a5684e295ba300094b  ../../参考材料/HCCL 集合通信算法建模源码/hccl_format/AllReduce/ring_allreduce.py
+059b0a09173a7b06e6b5a4b496dd137eac38d019313a644c3843b053ea192533  ../../参考材料/HCCL 集合通信算法建模源码/hccl_format/AllReduce/ahc.py
+ae0a16643341e2322f0c4803c987feb224adecd7b14049e74eea892b69e614b3  ../../参考材料/HCCL 集合通信算法建模源码/hccl_format/AllReduce/muti_tree.py
+20c7d5105812366ef42649dc6354b8079c45be924aaba6af84175f63f7c19e89  baselines.py
+5bb090346cda20571f90a4ef47e976d83a389a0a4b362e9b349ba8df5fffb6d8  check_tree.py
+93979d83e1dd58a165cf3c574e80952424650a63147033a9c02f9afbb98fe518  compact.py
+b8a7907889e118518658477bd05489c2300972e16157f87374cf3ff48971c887  count_ops.py
+5d49154b3302e7dee7e22b8cfa5642231cf8da6414a960e89f1ecd5a1e35bda0  plot.py
+855a6717f7d72e280b8fb7fa028d7dfe82378dc0a242c8de31f5ad51a501a5b6  reference.py
+94059d83227bc326524d0f98f2047582b0fbaa6932cfe4f3b5330051cdb795a1  run.py
+3a75a84809479b6ac7f05efdf36f5f1fd4a6d698d7194e85907ae3c6d11f0ce8  summarize.py
+4893b9470ce779d1fdf7b52f2dcec76ea07a3e3ac3e8858f9a8319d541250769  build.sh
+be7ef812140f0be4f27ff2f68f41230d182a1909255a6aa70d8c560961b5982c  environment.sh
+0d140686315dc243c1d664eea0509570e706f9856715ca23d95f8d6d23f617ea  suite.sh
+5dd06b96b0ba54315b8daa30c789bd8251b69ecc9bfcfd3fa33139764edeaa76  topology/collect.py
+26fc83318186ee7e351ac941038b003fe533e03e83da1456768606aba7ccb80d  topology/plot_ports.py
+0729532a1cc4ce75e26e3ba73dec5cbaf6915857df7f71c3ac08b2d62095be16  topology/reproduce.sh
+95ef423a7a16b4bca6b3c2a53bde692c9bce1f79210cf28ab2425ea0059ab157  network.conf
+91f269851c5837be80d798b533f8d3a3f97e44290db8a7ebfa02d7f110579f9d  centered_1024.topo
+60bed67b436b964c4a8484c7cc9b907a64ff1d0e488182f8ffd99781b8574deb  mixed_1024.topo
+44790bbe969b223503e1fc8f66677aef3a6c4f8e0398a9e39d7615505a992217  skewed_1024.topo
+3e3eac732b56f475a264815f9502185ce196adb1e97190b10f178a71aaf9f0e3  uniform_1024.topo

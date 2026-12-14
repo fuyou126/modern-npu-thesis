@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="400" viewBox="0 0 1000 400">
+  <title>各拓扑下一次 AllReduce 的跨机有效发送量分布</title>
+  <rect width="100%" height="100%" fill="white" />
+  <g font-family="Microsoft YaHei, SimHei, Noto Sans CJK SC, sans-serif" font-size="22" fill="#182937">
+    <text x="260" y="34" text-anchor="end">单端口发送量（MiB）</text>
+    <rect x="290" y="15" width="35" height="21" fill="#27486A" stroke="#516777" stroke-width="0.8" />
+    <text x="336" y="34" text-anchor="start">16.187</text>
+    <rect x="453" y="15" width="35" height="21" fill="#7EA8C5" stroke="#516777" stroke-width="0.8" />
+    <text x="499" y="34" text-anchor="start">12.140</text>
+    <rect x="616" y="15" width="35" height="21" fill="#C0D7E3" stroke="#516777" stroke-width="0.8" />
+    <text x="662" y="34" text-anchor="start">9.712</text>
+    <rect x="779" y="15" width="35" height="21" fill="#EDF1F4" stroke="#516777" stroke-width="0.8" />
+    <text x="825" y="34" text-anchor="start">8.093</text>
+    <text x="202" y="86" text-anchor="end">AHC（A）</text>
+    <rect x="216" y="60" width="752.0" height="37" fill="#7EA8C5" stroke="white" stroke-width="1.6" />
+    <text x="592.0" y="86" text-anchor="middle" fill="#102433">1024</text>
+    <rect x="216" y="60" width="752" height="37" fill="none" stroke="#516777" stroke-width="0.8" />
+    <text x="202" y="138" text-anchor="end">AHC（B）</text>
+    <rect x="216" y="112" width="141.0" height="37" fill="#27486A" stroke="white" stroke-width="1.6" />
+    <text x="286.5" y="138" text-anchor="middle" fill="white">192</text>
+    <rect x="357.0" y="112" width="376.0" height="37" fill="#7EA8C5" stroke="white" stroke-width="1.6" />
+    <text x="545.0" y="138" text-anchor="middle" fill="#102433">512</text>
+    <rect x="733.0" y="112" width="235.0" height="37" fill="#C0D7E3" stroke="white" stroke-width="1.6" />
+    <text x="850.5" y="138" text-anchor="middle" fill="#102433">320</text>
+    <rect x="216" y="112" width="752" height="37" fill="none" stroke="#516777" stroke-width="0.8" />
+    <text x="202" y="190" text-anchor="end">AHC（C）</text>
+    <rect x="216" y="164" width="282.0" height="37" fill="#27486A" stroke="white" stroke-width="1.6" />
+    <text x="357.0" y="190" text-anchor="middle" fill="white">384</text>
+    <rect x="498.0" y="164" width="470.0" height="37" fill="#C0D7E3" stroke="white" stroke-width="1.6" />
+    <text x="733.0" y="190" text-anchor="middle" fill="#102433">640</text>
+    <rect x="216" y="164" width="752" height="37" fill="none" stroke="#516777" stroke-width="0.8" />
+    <text x="202" y="242" text-anchor="end">AHC（D）</text>
+    <rect x="216" y="216" width="282.0" height="37" fill="#27486A" stroke="white" stroke-width="1.6" />
+    <text x="357.0" y="242" text-anchor="middle" fill="white">384</text>
+    <rect x="498.0" y="216" width="188.0" height="37" fill="#7EA8C5" stroke="white" stroke-width="1.6" />
+    <text x="592.0" y="242" text-anchor="middle" fill="#102433">256</text>
+    <rect x="686.0" y="216" width="282.0" height="37" fill="#EDF1F4" stroke="white" stroke-width="1.6" />
+    <text x="827.0" y="242" text-anchor="middle" fill="#102433">384</text>
+    <rect x="216" y="216" width="752" height="37" fill="none" stroke="#516777" stroke-width="0.8" />
+    <text x="202" y="294" text-anchor="end">分层多树（A～D）</text>
+    <rect x="216" y="268" width="752.0" height="37" fill="#7EA8C5" stroke="white" stroke-width="1.6" />
+    <text x="592.0" y="294" text-anchor="middle" fill="#102433">1024</text>
+    <rect x="216" y="268" width="752" height="37" fill="none" stroke="#516777" stroke-width="0.8" />
+    <path d="M216 322h752" stroke="#475665" stroke-width="1.2" />
+    <path d="M216.0 322v6" stroke="#475665" stroke-width="1.2" />
+    <text x="216.0" y="351" text-anchor="middle">0</text>
+    <path d="M310.0 322v6" stroke="#475665" stroke-width="1.2" />
+    <text x="310.0" y="351" text-anchor="middle">128</text>
+    <path d="M404.0 322v6" stroke="#475665" stroke-width="1.2" />
+    <text x="404.0" y="351" text-anchor="middle">256</text>
+    <path d="M498.0 322v6" stroke="#475665" stroke-width="1.2" />
+    <text x="498.0" y="351" text-anchor="middle">384</text>
+    <path d="M592.0 322v6" stroke="#475665" stroke-width="1.2" />
+    <text x="592.0" y="351" text-anchor="middle">512</text>
+    <path d="M686.0 322v6" stroke="#475665" stroke-width="1.2" />
+    <text x="686.0" y="351" text-anchor="middle">640</text>
+    <path d="M780.0 322v6" stroke="#475665" stroke-width="1.2" />
+    <text x="780.0" y="351" text-anchor="middle">768</text>
+    <path d="M874.0 322v6" stroke="#475665" stroke-width="1.2" />
+    <text x="874.0" y="351" text-anchor="middle">896</text>
+    <path d="M968.0 322v6" stroke="#475665" stroke-width="1.2" />
+    <text x="968.0" y="351" text-anchor="middle">1024</text>
+    <text x="592.0" y="388" text-anchor="middle">端口数（个）</text>
+  </g>
+</svg>

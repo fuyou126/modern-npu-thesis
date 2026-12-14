@@ -1,0 +1,4 @@
+sample,json_us,compact_us,rank_csv_equal,original_ops
+mixed_32_24.375_ring_1,3404.86,3404.86,True,12064
+mixed_32_24.375_ahc_1,4583.146,4583.146,True,6816
+mixed_32_24.375_tree_1,7678.781,7678.781,True,direct

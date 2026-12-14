@@ -1,0 +1,7 @@
+sample,full_us,compact_us,ranks_equal,ch4_status,ch4_us,ch4_ranks_equal
+span_32_3_ring_1,1209.503,1209.503,True,completed,1209.503,True
+span_32_3_ahc_1,3039.764,3039.764,True,timeout,,
+span_32_3_tree_1,1056.696,1056.696,True,completed,1056.696,True
+pair_32_3_ring_1,1208.961,1208.961,True,completed,1208.961,True
+pair_32_3_ahc_1,1753.606,1753.606,True,timeout,,
+pair_32_3_tree_1,885.828,885.828,True,completed,885.828,True

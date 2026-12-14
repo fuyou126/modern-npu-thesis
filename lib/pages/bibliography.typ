@@ -48,6 +48,9 @@
   body
 }
 
+// BibTeX 页码经解析后可能使用短横线或连接号。保持整个页码范围同一行。
+#let graduate-pages(pages) = box(str(pages).replace("--", "-").replace("–", "-"))
+
 #let render-custom-conference(entry, graduate: false, punct) = {
   let fields = entry.fields
   let lang = entry.lang
@@ -69,11 +72,9 @@
   }
   body += [#title]
   if graduate {
-    body += [[C]]
+    body += [[C]#punct.period ]
     if proceedings-title != "" {
-      body += [#("/" + "/")#proceedings-title#punct.period ]
-    } else {
-      body += [#punct.period ]
+      body += [#proceedings-title#punct.period ]
     }
   } else {
     body += [[A]#punct.period ]
@@ -101,7 +102,7 @@
   }
   if pages != "" {
     if graduate {
-      body += [#punct.colon #pages#punct.period #entry.ref-label]
+      body += [#punct.colon#graduate-pages(pages)#punct.period #entry.ref-label]
     } else {
       body += [#punct.period #pages#punct.period #entry.ref-label]
     }
@@ -109,6 +110,44 @@
     body += [#punct.period #entry.ref-label]
   }
   body
+}
+
+// 研究生范文按 [J] 著录期刊与 arXiv 预印本，保留 DOI 并显式注明预印本来源。
+#let render-graduate-journal(entry, punct) = {
+  let f = entry.fields
+  let title = f.at("title", default: "")
+  let year = str(f.at("year", default: ""))
+  let doi = f.at("doi", default: "")
+  if title == "" or year == "" { return entry.labeled-rendered }
+
+  let authors = format-authors(entry.parsed-names, entry.lang).trim(regex("[.．]"), at: end)
+  let body = [#authors#punct.period #title#box("[J]")#punct.period ]
+  if entry.entry-type == "preprint" {
+    let archive = f.at("archiveprefix", default: f.at("eprinttype", default: ""))
+    let id = f.at("eprint", default: "")
+    if lower(archive) != "arxiv" or id == "" { return entry.labeled-rendered }
+    body += [arXiv preprint #("arXiv:" + id)#punct.comma#year#punct.period]
+  } else {
+    let journal = f.at("journal", default: f.at("journaltitle", default: ""))
+    if journal == "" { return entry.labeled-rendered }
+    let volume = str(f.at("volume", default: ""))
+    let issue = str(f.at("number", default: f.at("issue", default: "")))
+    let pages = f.at("pages", default: "")
+    if entry.lang == "zh" and issue.contains(regex("^[1-9]$")) {
+      issue = "0" + issue
+    }
+    body += [#journal#punct.comma#year]
+    if volume != "" { body += [#punct.comma#volume] }
+    if issue != "" { body += [#punct.lparen#issue#punct.rparen] }
+    if pages != "" { body += [#punct.colon#graduate-pages(pages)] }
+    body += [#punct.period]
+  }
+  if doi != "" {
+    body += [ #link("https://doi.org/" + doi, [DOI: #doi])#punct.period]
+  } else if entry.entry-type == "article" and f.at("url", default: "") != "" {
+    body += [ #link(f.url, f.url)#punct.period]
+  }
+  [#body #entry.ref-label]
 }
 
 #let render-custom-other(entry, punct) = {
@@ -205,7 +244,9 @@
 // par-indent: "first-line" | "none" | 其它(悬挂/box)。
 #let gb7714-entries-renderer(graduate: false, par-indent: "none") = (entries) => {
   let render-one = (entry, punct) => {
-    if entry.entry-type == "patent" {
+    if graduate and entry.entry-type in ("article", "preprint") {
+      render-graduate-journal(entry, punct)
+    } else if entry.entry-type == "patent" {
       render-custom-patent(entry, punct)
     } else if entry.entry-type == "inproceedings" or entry.entry-type == "conference" {
       render-custom-conference(entry, graduate: graduate, punct)
@@ -225,6 +266,12 @@
     } else if par-indent == "none" {
       set par(hanging-indent: 0em, first-line-indent: (amount: 0em, all: true))
       [[#entry.order]#h(0.5em)#render-one(entry, punct)]
+    } else if graduate {
+      // 序号右对齐，续行起点与作者左端一致。
+      let number-width = 20pt
+      let gap = 5.4pt
+      set par(leading: 11.9pt, spacing: 14.5pt, hanging-indent: number-width + gap, first-line-indent: 0pt)
+      [#box(width: number-width, align(right)[\[#entry.order\]])#h(gap)#render-one(entry, punct)]
     } else {
       set par(hanging-indent: 2.5em, first-line-indent: (amount: 0em, all: true))
       [#box(width: 2em, align(right)[\[#entry.order\]])#h(0.5em)#render-one(entry, punct)]

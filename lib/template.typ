@@ -9,7 +9,7 @@
 #import "pages/bachelor-cover.typ": bachelor-cover
 #import "pages/graduate-cover.typ": master-cover
 #import "pages/abstract.typ": abstract-page
-#import "pages/outline.typ": outline-page
+#import "pages/outline.typ": float-outline-page, outline-page
 #import "pages/backmatter-page.typ": backmatter-page
 #import "pages/bibliography.typ": gb7714-entries-renderer
 #import "utils.typ": distribute, page-title
@@ -35,6 +35,8 @@
   info: (:),
   abstract: (:),
   abstract-en: (:),
+  list-of-figures: false,
+  list-of-tables: false,
   acknowledgement: none,
   bibliography: auto,
   achievements-bibliography: auto,
@@ -43,6 +45,7 @@
   scan-declaration: auto,
   design-summary: none,
   ref-par-indent: "none",
+  achievements-par-indent: auto,
   body,
 ) = {
   let bib-path = if bibliography == auto { default-bibliography(graduate) } else { none }
@@ -117,12 +120,15 @@
       let outline-title = page-title("outline", graduate: graduate, english-writing: english-writing)
       outline-page(
         title: if graduate { outline-title } else { [*#outline-title*] },
-        indent: if not graduate { (0em, 1.8em, 1.3em) } else { (0em, 1.8em, 1.7em) },
-        weight: if not graduate { ("bold", "regular", "regular") } else { (auto,) },
-        fill: if not graduate { ([#repeat(gap: -2pt)[#text(zh(6.5))[·]]],) } else { (repeat([.]),) },
-        vspace: if not graduate { (1.25em, 1em) } else { (none,) },
-        gap: if not graduate { (-0.5em, 0.5em) } else { (auto,) },
+        graduate: graduate,
       )
+    }
+
+    #if list-of-figures {
+      float-outline-page(page-title("list-of-figures", english-writing: english-writing), image)
+    }
+    #if list-of-tables {
+      float-outline-page(page-title("list-of-tables", english-writing: english-writing), table)
     }
 
     #if graduate or print-mode {
@@ -169,15 +175,22 @@
       "academic-achievements",
       english-writing: english-writing,
     )[
+      #let control = if achievements-par-indent == auto {
+        auto
+      } else {
+        gb7714-entries-renderer(graduate: true, par-indent: achievements-par-indent)
+      }
       #if achievements != none {
         gb7714-bibliography(
           manual-items: achievements,
           label: "achievements",
+          full-control: control,
         )
       } else {
         gb7714-bibliography(
           bib-content: read(default-achievements-bibliography()),
           label: "achievements",
+          full-control: control,
         )
       }
     ]
